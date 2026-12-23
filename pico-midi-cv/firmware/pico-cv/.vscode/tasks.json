@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compile Project",
+      "type": "process",
+      "command": "${userHome}/.pico-sdk/ninja/v1.12.1/ninja",
+      "args": [
+        "-C",
+        "${workspaceFolder}/build",
+        "pico-cv"
+      ],
+      "windows": {
+        "command": "${env:USERPROFILE}/.pico-sdk/ninja/v1.12.1/ninja.exe"
+      },
+      "group": "build",
+      "problemMatcher": "$gcc"
+    }
+  ]
+}

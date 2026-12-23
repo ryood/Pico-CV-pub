@@ -1,0 +1,31 @@
+# Rhythm patterns
+# N = NOTE, R = REST, T = TIE, S = SLIDE into a NOTE,
+# A = accented NOTE, X = SLIDE into an accented NOTE.
+# Copy a line to the end, give it a unique name (up to 8 characters),
+# and edit the steps. Spaces and tabs between steps are optional.
+# Keep the first 24 entries in order to preserve their factory IDs.
+
+STRAIGHT: NNNN
+PULSE: NRNR
+OFFBEAT: RRNR
+DOUBLE: NNRR
+TRIPLE: NNNR
+ACID 1: NNRN NRNR
+ACID 2: NTNR NNRN
+ACID 3: NRNN TRNN
+ACID 4: NTRN NTNR
+PSY 1: RNNN
+PSY 2: RNRN
+PSY 3: RNNR
+METAL 1: NTNN
+METAL 2: NNNT
+METAL 3: NNNN NNRR
+SLIDE 1: NSNN
+SLIDE 2: NNNS
+SLIDE 3: NSRN NSNR
+SLIDE 4: NSSR NTNS
+ACCENT 1: ANNN
+ACCENT 2: ANAN
+ACCENT 3: ANNA NNAN
+ACCENT 4: ASNR ASNR
+ACCENT 5: AXNR NSAR

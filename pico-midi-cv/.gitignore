@@ -1,0 +1,6 @@
+build*/
+**/.vscode/*
+!firmware/pico-cv/.vscode/extensions.json
+!firmware/pico-cv/.vscode/settings.json
+!firmware/pico-cv/.vscode/tasks.json
+CMakeUserPresets.json
